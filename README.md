@@ -12,3 +12,8 @@
 
 ## Установка
 Скачай последний `GlintSound_*_x64-setup.exe` из раздела [Releases](../../releases) и установи.
+## Требования (Windows 10/11)
+    winget install OpenJS.NodeJS.LTS
+    winget install Rustlang.Rustup
+    winget install Microsoft.VisualStudio.2022.BuildTools --override "--add Microsoft.VisualStudio.Workload.VCTools --includeRecommended --passive"
+WebView2 в Windows 11 уже есть. Если `link.exe` не найден, доустановите в Build Tools нагрузку «Разработка классических приложений на C++».
